@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 Jovy Lubrica Cabading
 San La Union
 19
 Ilove playing mobile legends
+=======
+
+>>>>>>> 9c2fc79c8fa44b7bcf53ec38427a8f32a7b997d1
